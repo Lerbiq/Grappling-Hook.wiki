@@ -1,4 +1,4 @@
-# Configuration
+# Introduction
 
 ***
 
@@ -52,5 +52,3 @@ If you're simply looking for the default config check here: [Default Configurati
   `- "world"`
   `- "world_nether"`
   `- "world_the_end"` - List of worlds the player can use the grappling hook in. Put every world on its own line (like in the default config) and don't forget to use the double-quotes. If you're not sure what the names of the worlds are check the name of the world folders.
-
-
