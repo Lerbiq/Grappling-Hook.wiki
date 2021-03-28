@@ -3,7 +3,6 @@
 
 Welcome to the grappling hook wiki! Since it's a small plugin there's not much to write about but it should help you configure the plugin to suit your needs :slightly_smiling_face: 
 
-**
 
 ## Navigation:
 
