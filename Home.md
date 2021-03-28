@@ -5,7 +5,7 @@ Welcome to the grappling hook wiki! Since it's a small plugin there's not much t
 
 **
 
-Navigation:
+## Navigation:
 
 Want to know what each config option does? Check here: [Configuration](https://github.com/Lerbiq/Grappling-Hook/wiki/Configuration)
 
