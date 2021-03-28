@@ -1,15 +1,5 @@
 # Permissions system
 
-One of the most wanted features with the original plugin was the ability to change/translate the messages. So I did that!
-Below you'll find an explanation of when every message is sent and available placeholders for them.
-
-If you're looking for what colors you can use, take a look here: [click me](https://www.spigotmc.org/attachments/example2-png.188806/)
-
-
-***
-
-## So here they are :)
-
 
 * grapplinghook.pull.self: Allows player to pull themselves to a location
         
