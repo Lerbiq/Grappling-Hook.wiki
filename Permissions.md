@@ -1,5 +1,3 @@
-# Permissions system
-
 
 * grapplinghook.pull.self: Allows player to pull themselves to a location
         
